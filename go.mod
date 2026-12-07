@@ -3,7 +3,7 @@ module github.com/concrnt/concrnt-policy-compiler
 go 1.27.4
 
 require (
-	github.com/concrnt/concrnt v1.12.3
+	github.com/concrnt/concrnt v1.12.7
 	github.com/google/go-cmp v0.7.0
 	github.com/open-policy-agent/opa v1.23.0
 	github.com/spf13/cobra v1.10.2
